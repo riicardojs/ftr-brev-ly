@@ -58,10 +58,10 @@ describe("export links", () => {
 
     expect(sut.csvRemoteURL).toBe("http://example.com/file.csv")
     expect(csvAsArray).toEqual([
-      ["ID", "URL original", "URL encurtada", "Data de criação"],
-      [link1.id, link1.originalURL, link1.shortURL, expect.any(String)],
-      [link2.id, link2.originalURL, link2.shortURL, expect.any(String)],
-      [link3.id, link3.originalURL, link3.shortURL, expect.any(String)],
+      ["ID", "URL original", "URL encurtada", "Data de criação", "Acessos"],
+      [link1.id, link1.originalURL, link1.shortURL, expect.any(String), "0"],
+      [link2.id, link2.originalURL, link2.shortURL, expect.any(String), "0"],
+      [link3.id, link3.originalURL, link3.shortURL, expect.any(String), "0"],
     ])
   })
 })
